@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <_ContentIncludedByDefault Remove="wwwroot\_app\env.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\assets\0.DNyseGkR.css" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\chunks\42ELFMsJ.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\chunks\6TFiLyde.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\chunks\BYQDkS-_.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\chunks\CmjL5_j2.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\chunks\DsnmJJEf.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\chunks\GLcXaBqY.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\chunks\VnoiZ6iW.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\entry\app.DJe5aYFF.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\entry\start.Bo7QL2_0.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\nodes\0.Bwyh1ZIF.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\nodes\1.DiDD-wUQ.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\nodes\2.DFf9ZKV_.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\nodes\3.C2uS4br5.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\immutable\nodes\4.C9H3isII.js" />
+    <_ContentIncludedByDefault Remove="wwwroot\_app\version.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
+</Project>
